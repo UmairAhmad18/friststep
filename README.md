@@ -1,2 +1,2 @@
 # friststep
-step
+step to learn js
